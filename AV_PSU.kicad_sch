@@ -922,7 +922,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "MC7805BDTRKG"
+			(property "PN" "MC7805BDTRKG"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -982,7 +982,7 @@
 						(type background)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -15.24 2.54 0)
 					(length 5.08)
 					(name "IN"
@@ -1018,7 +1018,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 15.24 2.54 180)
 					(length 5.08)
 					(name "OUT"

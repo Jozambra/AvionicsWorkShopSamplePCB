@@ -42,7 +42,7 @@
 					)
 				)
 			)
-			(property "Footprint" "BMI270_BOS"
+			(property "Footprint" "BMI270:BMI270_BOS-M"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,6 +67,17 @@
 				)
 			)
 			(property "Description" "9deg IMU"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PN" "BMI270"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -248,7 +259,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 0 -15.24 0)
 					(length 7.62)
 					(name "GNDIO"
@@ -266,7 +277,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 0 -17.78 0)
 					(length 7.62)
 					(name "GND"
@@ -909,7 +920,7 @@
 					)
 				)
 			)
-			(property "Footprint" "HLGA10_2P5X2P5_STM"
+			(property "Footprint" "LPS25HBTR:HLGA10_2P5X2P5_STM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -933,7 +944,18 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Pressure Sensor 3.77PSI ~ 18.27PSI (26kPa ~ 126kPa) Absolute 24 b 10-VFLGA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PN" "LPS25HBTR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1151,7 +1173,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 0 -13.97 0)
 					(length 7.62)
 					(name "GND"
@@ -1169,7 +1191,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 0 -11.43 0)
 					(length 7.62)
 					(name "GND"
