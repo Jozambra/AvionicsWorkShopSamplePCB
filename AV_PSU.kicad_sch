@@ -1946,6 +1946,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 86.36) (xy 105.41 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91660ffd-9e84-43f6-a7f2-35885b25844a")
+	)
+	(wire
+		(pts
 			(xy 129.54 105.41) (xy 124.46 105.41)
 		)
 		(stroke
@@ -2143,6 +2153,16 @@
 			(type default)
 		)
 		(uuid "f5aa9712-8e2b-4046-83ea-ca0c572602bc")
+	)
+	(label "Reg_Vin"
+		(at 105.41 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b76b5a53-0aef-42e4-99c0-34c0123e754a")
 	)
 	(global_label "Vin_raw+"
 		(shape input)
@@ -3220,7 +3240,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3299,7 +3319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 55.88 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3378,7 +3398,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 214.63 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3635,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5019_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 59.69 166.37 0)
 			(hide yes)
 			(show_name no)
